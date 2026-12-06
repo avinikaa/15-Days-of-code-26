@@ -136,7 +136,7 @@ what i watched:
 
 DAY 2 (16 jume):
 
-leetcode problems: 567 and 1047
+leetcode problems: 566 and 1047
 
 what i learned:
 string and its functioning 
@@ -208,6 +208,21 @@ leetcode:557,75,238,169
 DAY 15 (29 june):
 
 leetcode:504,507,228.
+
+15 DAYS OF CODE (WINTEER EDITION):
+
+DAY 1 (5 DEC):
+
+whai i watched:
+https://youtu.be/HcOc7P5BMi4?si=Bv3Ys6KfuKAI793A
+https://youtu.be/ESnrn1kAD4E?si=0h7HzI9DMjSca9Gh (half)
+
+what i learned:
+overview of html.
+started leaning css too.
+
+
+
 
 
 
