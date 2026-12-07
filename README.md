@@ -217,9 +217,26 @@ whai i watched:
 https://youtu.be/HcOc7P5BMi4?si=Bv3Ys6KfuKAI793A
 https://youtu.be/ESnrn1kAD4E?si=0h7HzI9DMjSca9Gh (half)
 
-what i learned:
+what i did:
 overview of html.
-started leaning css too.
+started learning css too.
+
+DAY 2 (6 DEC):
+
+https://youtu.be/ESnrn1kAD4E?si=0h7HzI9DMjSca9Gh
+
+DAY 3 (7 DEC):
+
+https://youtu.be/cvoLc3deAdQ?si=Layvg7lHt1FP6zbE
+https://youtu.be/-GoKoR6aLcY?si=AOFy6gPEqNgqwu8Z
+https://youtu.be/yY0bKZNYmJs?si=LmCmWJwmIh6wJq1a
+
+what I did:
+started javascript.
+attended codechef contest.
+
+
+
 
 
 
