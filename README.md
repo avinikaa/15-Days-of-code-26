@@ -235,6 +235,26 @@ what I did:
 started javascript.
 attended codechef contest.
 
+DAY 4 (8 DEC):
+
+https://youtu.be/-9knnv97wSc?si=mIyvKOwG58fcg4wN
+https://youtu.be/X7hDBhd_L5U?si=aJBZqr1-2KYz1_20
+https://youtu.be/fozwNnFunlo?si=CEJf6242V1ycE6hL
+
+what i did:
+whatched lectures of js.
+
+DAY 9 (9 DEC) :
+
+https://youtu.be/giP2uXMlv4c?si=aPeC_ld0axmmmL4z
+https://youtu.be/suMvZWjjKbo?si=845nNyyDRFpz4o5W
+
+what i did:
+watched js lectures.
+attended codechef contest: attempted 4 problems and solved 3 correctly.
+
+
+
 
 
 
