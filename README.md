@@ -225,6 +225,9 @@ DAY 2 (6 DEC):
 
 https://youtu.be/ESnrn1kAD4E?si=0h7HzI9DMjSca9Gh
 
+what I did:
+completed css.
+
 DAY 3 (7 DEC):
 
 https://youtu.be/cvoLc3deAdQ?si=Layvg7lHt1FP6zbE
@@ -244,7 +247,7 @@ https://youtu.be/fozwNnFunlo?si=CEJf6242V1ycE6hL
 what i did:
 whatched lectures of js.
 
-DAY 9 (9 DEC) :
+DAY 5 (9 DEC) :
 
 https://youtu.be/giP2uXMlv4c?si=aPeC_ld0axmmmL4z
 https://youtu.be/suMvZWjjKbo?si=845nNyyDRFpz4o5W
@@ -252,6 +255,20 @@ https://youtu.be/suMvZWjjKbo?si=845nNyyDRFpz4o5W
 what i did:
 watched js lectures.
 attended codechef contest: attempted 4 problems and solved 3 correctly.
+
+DAY 6 (10 DEC) :
+
+https://youtu.be/7gwc-1czolw?si=WKRMAeeGuxL4hII9
+https://youtu.be/fozwNnFunlo?si=n9QELYRtlzu3E_79
+https://youtu.be/_KqpeDc47Ro?si=WAQsnc1GOPhruhrz
+https://youtu.be/tGLCuoumaGY?si=3qGBPte-w_EjiEwP
+
+what I did:
+whatched 4 lectures of js.
+
+
+
+
 
 
 
