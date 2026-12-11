@@ -266,8 +266,16 @@ https://youtu.be/tGLCuoumaGY?si=3qGBPte-w_EjiEwP
 what I did:
 whatched 4 lectures of js.
 
+DAY 7 (11 DEC) :
 
+https://youtu.be/cejBux2gtEE?si=N5r3tsHyPuKBGe4n
+https://youtu.be/m6azhgyCi-k?si=se7O5TLxeKtv3obU
+https://youtu.be/vVYOHmqQDCU?si=V6d4jbuU9sR4zpfF
+https://youtu.be/4lb2pXWWXJI?si=CNYFEy-QgWKuaMLO
+https://youtu.be/AViTh83k-IE?si=FsWQj7HYIA6jKrse
 
+what I did:
+watched 5 lectures of js.
 
 
 
