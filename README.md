@@ -277,6 +277,25 @@ https://youtu.be/AViTh83k-IE?si=FsWQj7HYIA6jKrse
 what I did:
 watched 5 lectures of js.
 
+DAY 8 (12 DEC):
+
+https://youtu.be/Bn56WahG_t0?si=hXM0FJcNUq8wDgrD
+https://youtu.be/t7ZHPhgdA4U?si=QAAUB5kYspG8249F
+
+what i did:
+watched 2 lectures of js.
+started working on flipkart clone.
+
+DAY 9 (13 DEC):
+
+https://youtu.be/cHHU0jXfjKY?si=40UETRrUavvmVsm7
+https://youtu.be/eWwge2YpHhc?si=pAUekNVcBD1-WRAD
+https://youtu.be/cHHU0jXfjKY?si=OKoLULoBdQQ7W_Jo
+
+what I did:
+attended leetcode contest:
+watched 3 lectures of js.
+
 
 
 
