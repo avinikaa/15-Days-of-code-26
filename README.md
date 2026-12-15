@@ -296,6 +296,23 @@ what I did:
 attended leetcode contest:
 watched 3 lectures of js.
 
+DAY 10 (14 DEC):
+
+https://youtu.be/eWwge2YpHhc?si=w2ss8ccm0YKo7mah
+https://youtu.be/9ksqBa8_txM?si=a4BDZxraRq_uRWJl
+https://youtu.be/GAIbn16Iytc?si=JoXOTx9yPrZekFvZ
+https://youtu.be/ByhtOgF6uYM?si=Ss7toknoZNL3ZhM_
+
+what i did:
+watched 4 lectures of js.
+
+DAY 11 (15 DEC):
+
+https://youtu.be/ByhtOgF6uYM?si=5ohJj2Agyzu36HTF
+https://youtu.be/0P_YvC6Gg0c?si=Hsh56KtJE-7bchDc
+
+what i did:
+whatched 2 lectures of js.
 
 
 
