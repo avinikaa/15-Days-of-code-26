@@ -314,6 +314,19 @@ https://youtu.be/0P_YvC6Gg0c?si=Hsh56KtJE-7bchDc
 what i did:
 whatched 2 lectures of js.
 
+DAY 12 (16 DEC):
+
+https://youtu.be/Y1cpFsXrEgY?si=5HslZFn27Pro1iEV
+https://youtu.be/w3Q55-l47P0?si=-0kqhpHOlofehy6g
+https://youtu.be/M0YImBHQsWU?si=BaPiP_3UFGhwoaWy
+https://youtu.be/9MfwYoWKKVE?si=Sf5kJ5wCYpRnV2UP
+
+what I did:
+watched 4 lectures of js.
+attended codechef contest.
+
+
+
 
 
 
