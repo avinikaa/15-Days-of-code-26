@@ -221,6 +221,10 @@ what i did:
 overview of html.
 started learning css too.
 
+attend leetcode contest:
+https://leetcode.com/contest/biweekly-contest-197/
+attempted 1 question but couldnt solve it 
+
 DAY 2 (6 DEC):
 
 https://youtu.be/ESnrn1kAD4E?si=0h7HzI9DMjSca9Gh
@@ -230,112 +234,148 @@ completed css.
 
 DAY 3 (7 DEC):
 
-https://youtu.be/cvoLc3deAdQ?si=Layvg7lHt1FP6zbE
-https://youtu.be/-GoKoR6aLcY?si=AOFy6gPEqNgqwu8Z
-https://youtu.be/yY0bKZNYmJs?si=LmCmWJwmIh6wJq1a
-
 what I did:
 watched lecture 1-3 of js.
 https://youtu.be/cvoLc3deAdQ?si=Layvg7lHt1FP6zbE
 https://youtu.be/-GoKoR6aLcY?si=AOFy6gPEqNgqwu8Z
 https://youtu.be/yY0bKZNYmJs?si=LmCmWJwmIh6wJq1a
 
-Prepared notes:
-[click here](basic.js)
 
 attended codechef contest.
 https://www.codechef.com/DSAMONDAY032
+(2 solved, 1 partially correct, 1 attempted)
 
 
 DAY 4 (8 DEC):
 
+what i did:
+whatched lecture 4-6 of js.
 https://youtu.be/-9knnv97wSc?si=mIyvKOwG58fcg4wN
 https://youtu.be/X7hDBhd_L5U?si=aJBZqr1-2KYz1_20
 https://youtu.be/fozwNnFunlo?si=CEJf6242V1ycE6hL
 
-what i did:
-whatched lectures of js.
+Prepared notes:
+[click here](basic.js)
+
 
 DAY 5 (9 DEC) :
 
+what i did:
+watched js lectures 7-8.
 https://youtu.be/giP2uXMlv4c?si=aPeC_ld0axmmmL4z
 https://youtu.be/suMvZWjjKbo?si=845nNyyDRFpz4o5W
 
-what i did:
-watched js lectures.
-attended codechef contest: attempted 4 problems and solved 3 correctly.
+
+attended codechef contest.
+https://www.codechef.com/DSAMONDAY032
+(3 solved, 1 attempted)
+
 
 DAY 6 (10 DEC) :
 
+what I did:
+whatched lectures 9-12 of js.
 https://youtu.be/7gwc-1czolw?si=WKRMAeeGuxL4hII9
 https://youtu.be/fozwNnFunlo?si=n9QELYRtlzu3E_79
 https://youtu.be/_KqpeDc47Ro?si=WAQsnc1GOPhruhrz
 https://youtu.be/tGLCuoumaGY?si=3qGBPte-w_EjiEwP
 
-what I did:
-whatched 4 lectures of js.
+Prepared notes:
+[click here](basic.js)
+
 
 DAY 7 (11 DEC) :
 
+what I did:
+watched lectures 13-18 of js.
 https://youtu.be/cejBux2gtEE?si=N5r3tsHyPuKBGe4n
 https://youtu.be/m6azhgyCi-k?si=se7O5TLxeKtv3obU
 https://youtu.be/vVYOHmqQDCU?si=V6d4jbuU9sR4zpfF
 https://youtu.be/4lb2pXWWXJI?si=CNYFEy-QgWKuaMLO
 https://youtu.be/AViTh83k-IE?si=FsWQj7HYIA6jKrse
 
-what I did:
-watched 5 lectures of js.
+Prepared notes:
+[click here for array notes](arrays.js)
+
+Prepared notes:
+[click here for object notes](objects.js)
+
+
 
 DAY 8 (12 DEC):
 
+what i did:
+watched lectures  19 - 20 of js.
 https://youtu.be/Bn56WahG_t0?si=hXM0FJcNUq8wDgrD
 https://youtu.be/t7ZHPhgdA4U?si=QAAUB5kYspG8249F
 
-what i did:
-watched 2 lectures of js.
+Prepared notes:
+[click here for function notes](func.js)
+
+
 started working on flipkart clone.
 
 DAY 9 (13 DEC):
 
-https://youtu.be/cHHU0jXfjKY?si=40UETRrUavvmVsm7
-https://youtu.be/eWwge2YpHhc?si=pAUekNVcBD1-WRAD
-https://youtu.be/cHHU0jXfjKY?si=OKoLULoBdQQ7W_Jo
 
 what I did:
+watched lecture 21 of js.
+https://youtu.be/cHHU0jXfjKY?si=40UETRrUavvmVsm7
+
 attended leetcode contest:
-watched 3 lectures of js.
+https://leetcode.com/contest/weekly-contest-532/
+(1 solved, 1 attempted)
+
 
 DAY 10 (14 DEC):
 
+what i did:
+watched lecture 22-25 of js.
 https://youtu.be/eWwge2YpHhc?si=w2ss8ccm0YKo7mah
 https://youtu.be/9ksqBa8_txM?si=a4BDZxraRq_uRWJl
 https://youtu.be/GAIbn16Iytc?si=JoXOTx9yPrZekFvZ
 https://youtu.be/ByhtOgF6uYM?si=Ss7toknoZNL3ZhM_
 
-what i did:
-watched 4 lectures of js.
+Prepared notes:
+[click here for function notes](func.js)
+
 
 DAY 11 (15 DEC):
 
-https://youtu.be/ByhtOgF6uYM?si=5ohJj2Agyzu36HTF
-https://youtu.be/0P_YvC6Gg0c?si=Hsh56KtJE-7bchDc
-
 what i did:
-whatched 2 lectures of js.
+whatched lecture 26-27 of js.
+https://youtu.be/0P_YvC6Gg0c?si=Hsh56KtJE-7bchDc
+https://youtu.be/Y1cpFsXrEgY?si=5HslZFn27Pro1iEV
+
+Prepared notes:
+[click here for control flow notes](controlflow.js)
 
 DAY 12 (16 DEC):
 
-https://youtu.be/Y1cpFsXrEgY?si=5HslZFn27Pro1iEV
+what I did:
+watched lecture 28-30 of js.
 https://youtu.be/w3Q55-l47P0?si=-0kqhpHOlofehy6g
 https://youtu.be/M0YImBHQsWU?si=BaPiP_3UFGhwoaWy
 https://youtu.be/9MfwYoWKKVE?si=Sf5kJ5wCYpRnV2UP
 
-what I did:
-watched 4 lectures of js.
+Prepared notes:
+[click here for loops notes](loops.js)
+
+Prepared notes:
+[click here for filter map notes](filtermap.js)
+
+Prepared notes:
+[click here for reduce notes](reduce.js)
+
 attended codechef contest.
+https://www.codechef.com/START269D
+(3 solved, 1 attempted)
+
 
 DAY 13 (17 DEC):
 
+what i did:
+watched lecture 31-34 of js.
 https://youtu.be/DcjNkHtDj8A?si=Y4w_faGWu6IRN3Jq
 https://youtu.be/Ab6K57WjWTE?si=qtHkLIKBCh_4OpD9
 https://youtu.be/xAvTgCsCHLs?si=NzX3KbddWVzc3JWq
@@ -343,13 +383,22 @@ https://youtu.be/VQlY-X_eeTE?si=sxIs5b_S48PThtf5
 
 DAY 14 (18 DEC):
 
+watched lecture 35 of js.
 https://youtu.be/EGqHVjU-fas?si=oQxElKDPZxuYIJnH
+
 
 DAY 15 (19 DEC):
 
+what i did:
+watched lecture 36-38 of js.
 https://youtu.be/_ALUMTa8BAE?si=1ygQAIjsutV6zron
 https://youtu.be/efrW5-IYoCU?si=fyzwobTXs8ElfmZT
 https://youtu.be/efrW5-IYoCU?si=1KoCVwZaVvoA5TWK
+
+attended leetcode contest:
+https://leetcode.com/contest/biweekly-contest-198/
+(2 solved)
+
 
 
 
