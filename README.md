@@ -235,8 +235,17 @@ https://youtu.be/-GoKoR6aLcY?si=AOFy6gPEqNgqwu8Z
 https://youtu.be/yY0bKZNYmJs?si=LmCmWJwmIh6wJq1a
 
 what I did:
-started javascript.
+watched lecture 1-3 of js.
+https://youtu.be/cvoLc3deAdQ?si=Layvg7lHt1FP6zbE
+https://youtu.be/-GoKoR6aLcY?si=AOFy6gPEqNgqwu8Z
+https://youtu.be/yY0bKZNYmJs?si=LmCmWJwmIh6wJq1a
+
+Prepared notes:
+[click here](basic.js)
+
 attended codechef contest.
+https://www.codechef.com/DSAMONDAY032
+
 
 DAY 4 (8 DEC):
 
@@ -325,6 +334,22 @@ what I did:
 watched 4 lectures of js.
 attended codechef contest.
 
+DAY 13 (17 DEC):
+
+https://youtu.be/DcjNkHtDj8A?si=Y4w_faGWu6IRN3Jq
+https://youtu.be/Ab6K57WjWTE?si=qtHkLIKBCh_4OpD9
+https://youtu.be/xAvTgCsCHLs?si=NzX3KbddWVzc3JWq
+https://youtu.be/VQlY-X_eeTE?si=sxIs5b_S48PThtf5
+
+DAY 14 (18 DEC):
+
+https://youtu.be/EGqHVjU-fas?si=oQxElKDPZxuYIJnH
+
+DAY 15 (19 DEC):
+
+https://youtu.be/_ALUMTa8BAE?si=1ygQAIjsutV6zron
+https://youtu.be/efrW5-IYoCU?si=fyzwobTXs8ElfmZT
+https://youtu.be/efrW5-IYoCU?si=1KoCVwZaVvoA5TWK
 
 
 
